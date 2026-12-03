@@ -24,7 +24,7 @@ export const RESTAURANT_LOCATION = {
 };
 
 export const PHOTO_GEO: Record<string, string> = {
-  [`${CDN}/gallery-tandoori-platter.webp`]: "Tandoori Platter",
+  [`${CDN}/tandoori-mixed-grill-platter-nana-sans-canggu.webp`]: "Tandoori Platter",
   [`${CDN}/gallery-chicken-tikka-masala.webp`]: "Chicken Tikka Masala",
   [`${CDN}/gallery-tandoori-chicken.webp`]: "Tandoori Chicken",
   [`${CDN}/gallery-vegetarian-curry.webp`]: "Vegetarian Curry",

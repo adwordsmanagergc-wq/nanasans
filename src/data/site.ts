@@ -43,5 +43,5 @@ export const SITE = {
   geo: { latitude: -8.6413098, longitude: 115.1545625 },
   postalCode: "80351",
   /** Default social preview image (absolute URL). JPG for the widest app support. */
-  ogImage: `${SITE_ORIGIN}/images/gallery-tandoori-platter.jpg`,
+  ogImage: `${SITE_ORIGIN}/images/tandoori-mixed-grill-platter-nana-sans-canggu.jpg`,
 };

@@ -80,7 +80,7 @@ Next time the Canggu heat gets to you, come dine with us. [Message us on WhatsAp
     date: "2026-08-04",
     readTime: "6 min read",
     image:
-      "/images/gallery-tandoori-platter.webp",
+      "/images/tandoori-mixed-grill-platter-nana-sans-canggu.webp",
     imageAlt:
       "Authentic tandoori platter at Nana Sans, the best Indian restaurant in Canggu, Bali",
     keywords:

@@ -7,7 +7,7 @@ import Reveal from "./Reveal";
 
 const galleryImages = [
   {
-    src: `${CDN}/gallery-tandoori-platter.webp`,
+    src: `${CDN}/tandoori-mixed-grill-platter-nana-sans-canggu.webp`,
     alt: "Authentic tandoori platter at Nana Sans Tandoori Kitchen in Canggu, Bali",
     span: "md:col-span-2 md:row-span-2",
   },
