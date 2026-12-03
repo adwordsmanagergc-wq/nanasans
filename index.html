@@ -11,6 +11,31 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300..700&display=swap"/>
     <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+    <!-- Meta Pixel (shared pixel 1888597855659388) -->
+    <script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1888597855659388');
+fbq('track','PageView');
+(function(){
+  // In-app page changes count as page views too.
+  var last=location.pathname;
+  function onNav(){if(location.pathname!==last){last=location.pathname;fbq('track','PageView');}}
+  ['pushState','replaceState'].forEach(function(m){var o=history[m];history[m]=function(){var r=o.apply(this,arguments);setTimeout(onNav,0);return r;};});
+  addEventListener('popstate',onNav);
+  // Key taps: WhatsApp/phone = Contact, Grab/GoFood = OrderClick, Google Maps = FindLocation.
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    if(/wa\.me|whatsapp|^tel:/i.test(h))fbq('track','Contact',{content_name:/^tel:/i.test(h)?'phone':'whatsapp'});
+    else if(/grab\.com|gofood|gojek/i.test(h))fbq('trackCustom','OrderClick',{platform:/gofood|gojek/i.test(h)?'GoFood':'GrabFood'});
+    else if(/maps\.app\.goo\.gl|goo\.gl\/maps|google\.[a-z.]+\/maps/i.test(h))fbq('track','FindLocation');
+  },true);
+})();
+    </script>
+    <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1888597855659388&ev=PageView&noscript=1"/></noscript>
   </head>
   <body>
     <div id="root"></div>
